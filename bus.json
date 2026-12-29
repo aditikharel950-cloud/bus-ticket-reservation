@@ -1,0 +1,43 @@
+{
+   "module":"Seat Management",
+    "rows": 8,
+    "Column": 3,
+    "total_seats": 24,
+    "seats":[
+       {"seat": "A1", "status": "Available"},
+       {"seat": "A2", "status": "Available"},
+       {"seat": "A3", "status": "Available"},
+
+       {"seat": "B1", "status": "Available"},
+       {"seat": "B2", "status": "Available"},
+       {"seat": "B3", "status": "Available"},
+
+       {"seat": "C1", "status": "Available"},
+       {"seat": "C2", "status": "Available"},
+       {"seat": "C3", "status": "Available"},
+
+       {"seat": "D1", "status": "Available"},
+       {"seat": "D2", "status": "Available"},
+       {"seat": "D3", "status": "Available"},
+
+       {"seat": "E1", "status": "Available"},
+       {"seat": "E2", "status": "Available"},
+       {"seat": "E3", "status": "Available"},
+
+       {"seat": "F1", "status": "Available"},
+       {"seat": "F2", "status": "Available"},
+       {"seat": "F3", "status": "Available"},
+
+       {"seat": "G1", "status": "Available"},
+       {"seat": "G2", "status": "Available"},  
+       {"seat": "G3", "status": "Available"}, 
+
+       {"seat": "H1", "status": "Available"},
+       {"seat": "H2", "status": "Available"},
+       {"seat": "H3", "status": "Available"},
+  ]
+}
+
+
+
+ 
